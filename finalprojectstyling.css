@@ -28,6 +28,7 @@ img{
 }
 .navigationbar{
     overflow:hidden;
+    background-color: #506D5B;
 }
 .contactus{
     float:right !important;
@@ -142,14 +143,12 @@ h1+img{
 form{
     background-color:#97B1A6;
 }
-/**#containerlandingpage,{
-    display:grid;
-}**/
-/**#recipeclassgrid {
-    display:flexbox
-}**/
+body{
+    background-color: #FAF7F0;
+    color: #30372F;
+}
 .websitename{
-    font-family: "STIX two text", sans-serif;
+    font-family: "STIX two text", georgia, sans-serif;
     font-size: 50px;
 }
 #firstline{
