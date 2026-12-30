@@ -1,3 +1,21 @@
+.recipe-grid {
+    display: grid;
+    grid-template-columns:auto auto auto;
+    gap:0px;
+    padding:0px;
+    margin: 0px 0px 0px 0px;
+    align-content:start;
+    width:80%;
+    height:80%;
+}
+.row img{
+    min-width: 100%;
+    height: 100%;
+    object-fit:cover;
+    margin: 2px 2px 2px 2px;
+    display:block;
+    aspect-ratio:1/1;
+}
 nav ul li{
     list-style: none;
 }
@@ -28,7 +46,6 @@ img{
 }
 .navigationbar{
     overflow:hidden;
-    background-color: #506D5B;
 }
 .contactus{
     float:right !important;
@@ -143,12 +160,14 @@ h1+img{
 form{
     background-color:#97B1A6;
 }
-body{
-    background-color: #FAF7F0;
-    color: #30372F;
-}
+/**#containerlandingpage,{
+    display:grid;
+}**/
+/**#recipeclassgrid {
+    display:flexbox
+}**/
 .websitename{
-    font-family: "STIX two text", georgia, sans-serif;
+    font-family: "STIX two text", sans-serif;
     font-size: 50px;
 }
 #firstline{
@@ -185,6 +204,25 @@ input[type=submit]{
         display:grid;
         grid-template-columns:65% 35%;
     }
+    .recipe-grid {
+    display: grid;
+    grid-template-columns:auto auto;
+    gap:0px;
+    padding:0px;
+    margin: 0px 0px 0px 0px;
+    align-content:start;
+    width:80%;
+    height:80%;
+}
+    .row img{
+    min-width: 500px;
+    width: 100%;
+    height: 100%;
+    object-fit:contain;
+    margin: 2px 2px 2px 2px;
+    display:block;
+    aspect-ratio:1/1;
+}
 }
 @media only screen and (max-width: 1000px) and (min-width:600px){
     #container{
@@ -194,6 +232,24 @@ input[type=submit]{
     input[type=text], input[type=email], input[type=submit], #yourmessage{
         width: 85%;
     }
+        .recipe-grid {
+    display: grid;
+    grid-template-columns:auto auto;
+    gap:0px;
+    padding:0px;
+    margin: 0px 0px 0px 0px;
+    align-content:start;
+    width:80%;
+    height:80%;
+}
+    .row img{
+    min-width: 300px;
+    height: 100%;
+    object-fit:contain;
+    margin: 2px 2px 2px 2px;
+    display:block;
+    aspect-ratio:1/1;
+}
 }
 @media only screen and (max-width: 800px){
     .contactus{
@@ -206,6 +262,25 @@ input[type=submit]{
     background-color:rgb(235,186,185);
     margin: 1% 1% 1% 1%;
     }
+        .recipe-grid {
+    display: grid;
+    grid-template-columns:auto;
+    gap:0px;
+    padding:0px;
+    margin: 0px 0px 0px 0px;
+    align-content:start;
+    width:80%;
+    height:80%;
+}
+    .row img{
+    min-width: 500px;
+    width: 100%;
+    height: 100%;
+    object-fit:contain;
+    margin: 2px 2px 2px 2px;
+    display:block;
+    aspect-ratio:1/1;
+}
 }
 @media only screen and (max-width: 600px){
     input[type=text], input[type=email], input[type=submit], #yourmessage{
